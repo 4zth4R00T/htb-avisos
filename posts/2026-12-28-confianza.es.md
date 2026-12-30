@@ -1,4 +1,4 @@
-# Si tienes la app, es porque se te tiene confianza
+# Snow eres gay
 
 ![La caja](img/caja.png)
 
