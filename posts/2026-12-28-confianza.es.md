@@ -1,4 +1,4 @@
-# Snow eres gay
+# Snow, FURROLIN y Monty son gays
 
 ![La caja](img/caja.png)
 
